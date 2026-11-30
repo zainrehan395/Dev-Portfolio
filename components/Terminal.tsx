@@ -200,7 +200,7 @@ function buildContact(): Segment[][] {
 function buildStack(): Segment[][] {
     return [
         [s("CORE ARCHITECTURE", C.yellow, true)],
-        [s("  ► ", C.orange), s("Frontend  ", C.blue), s("Next.js · React · React Native · TypeScript · Tailwind CSS", C.white)],
+        [s("  ► ", C.orange), s("Frontend  ", C.blue), s("Next.js · React.js · TypeScript · Tailwind CSS", C.white)],
         [s("  ► ", C.orange), s("Backend   ", C.blue), s("Node.js · Express · NestJS · tRPC · Socket.IO · WebRTC · GraphQL", C.white)],
         [s("  ► ", C.orange), s("Cloud     ", C.blue), s("AWS S3 · Lambda · CloudFront · EC2 · Docker · Vercel", C.white)],
         [s("  ► ", C.orange), s("Tooling   ", C.blue), s("Git · GitHub Actions · Playwright · Vitest · Claude Code · Cursor", C.white)],
@@ -278,9 +278,9 @@ function buildLs(): Segment[][] {
 function buildCat(args: string): Segment[][] {
     const file = args.trim().toLowerCase();
     switch (file) {
-        case "about.txt": return [[s("Zain-ul-Abideen - Full Stack Software Engineer", C.bright, true)], [s("Based in Lahore, Pakistan.", C.white)], [s("3+ years building scalable React, Next.js, React Native, and Node.js products.", C.white)]];
+        case "about.txt": return [[s("Zain-ul-Abideen - Full Stack Software Engineer", C.bright, true)], [s("Based in Lahore, Pakistan.", C.white)], [s("3+ years building scalable React.js, Next.js, and Node.js products.", C.white)]];
         case "resume.pdf": return [[s("⚠  Binary file. Use ", C.yellow), s("resume", C.green, true), s(" command to download.", C.yellow)]];
-        case "stack.json": return [[s("{", C.dim)], [s('  "frontend": ["Next.js","React","React Native","TypeScript","Tailwind"],', C.white)], [s('  "backend":  ["Node.js","Express","NestJS","tRPC","Socket.IO","WebRTC"],', C.white)], [s('  "cloud":    ["AWS","Docker","Vercel","GitHub Actions"],', C.white)], [s('  "ai":       ["Claude Code","Cursor","Google Stitch"]', C.white)], [s("}", C.dim)]];
+        case "stack.json": return [[s("{", C.dim)], [s('  "frontend": ["Next.js","React.js","TypeScript","Tailwind"],', C.white)], [s('  "backend":  ["Node.js","Express","NestJS","tRPC","Socket.IO","WebRTC"],', C.white)], [s('  "cloud":    ["AWS","Docker","Vercel","GitHub Actions"],', C.white)], [s('  "ai":       ["Claude Code","Cursor","Google Stitch"]', C.white)], [s("}", C.dim)]];
         default: return [[s(`cat: ${file}: No such file or directory`, C.red)]];
     }
 }

@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   shortName: "Zain",
   title: "Zain-ul-Abideen · Full Stack Software Engineer",
   description:
-    "Full Stack Software Engineer with 3+ years of experience building scalable, production-grade web and mobile applications with React, Next.js, React Native, Node.js, TypeScript, and AWS. Delivered SaaS, messaging, logistics, and marketplace platforms for clients in the United States and the Middle East.",
+    "Full Stack Software Engineer with 3+ years of experience building scalable, production-grade web applications with React.js, Next.js, Node.js, TypeScript, and AWS. Delivered SaaS, messaging, logistics, and marketplace platforms for clients in the United States and the Middle East.",
   url: "https://dev-portfolio-zain.vercel.app",
   email: "zainrehan395@gmail.com",
   phone: "+92 317 4497273",
@@ -16,7 +16,7 @@ export const SITE_CONFIG = {
     github: "https://github.com/zainrehan395",
   },
   accent: "var(--color-brand)",
-  marqueeText: "FULL STACK ENGINEER // REACT // NEXT.JS // REACT NATIVE // NODE // AWS // ",
+  marqueeText: "FULL STACK ENGINEER // REACT.JS // NEXT.JS // NODE // AWS // ",
 } as const;
 
 export const EXPERIENCE_DATA = [
@@ -304,7 +304,7 @@ export const SKILLS = [
   },
   {
     category: "Frontend",
-    items: ["React", "Next.js", "React Native", "Nuxt.js", "Angular", "Redux", "Zustand", "Tailwind CSS", "GSAP", "Three.js"],
+    items: ["React.js", "Next.js", "Nuxt.js", "Angular", "Redux", "Zustand", "Tailwind CSS", "GSAP", "Three.js"],
   },
   {
     category: "Backend",
@@ -358,14 +358,14 @@ export const HERO_PANELS = {
     tag: "STACK",
     meta: "WHAT I BUILD WITH",
     title: "FULL STACK ENGINEER",
-    desc: "TypeScript, React, Next.js, React Native, and Node.js apps with a bias for performance, clean code, and ownership.",
+    desc: "TypeScript, React.js, Next.js, and Node.js apps with a bias for performance, clean code, and ownership.",
     stack: [
       "TypeScript",
-      "React",
+      "React.js",
       "Next.js",
-      "React Native",
       "Node.js",
       "NestJS",
+      "Nuxt.js",
       "AWS",
       "WebRTC",
     ],
