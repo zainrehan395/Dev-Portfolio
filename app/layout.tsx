@@ -29,7 +29,6 @@ export const metadata: Metadata = {
     "Zain-ul-Abideen",
     "Software Engineer",
     "Full Stack Developer",
-    "React Native",
     "React",
     "Next.js",
     "TypeScript",

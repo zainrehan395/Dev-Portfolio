@@ -70,7 +70,7 @@ export default function Image() {
               maxWidth: 920,
             }}
           >
-            React · Next.js · React Native · Node.js · AWS
+            React.js · Next.js · TypeScript · Node.js · AWS
           </span>
         </div>
 
