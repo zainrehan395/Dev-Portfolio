@@ -231,7 +231,7 @@ export default function ExperienceShowcase() {
           Experience
         </h2>
         <p className="mt-4 max-w-xl text-sm md:text-base text-white/45 leading-relaxed">
-          Two years of product engineering across React, Next.js, Node.js, and AWS.
+          3+ years of full-stack engineering across React, Next.js, React Native, Node.js, and AWS.
         </p>
       </div>
 

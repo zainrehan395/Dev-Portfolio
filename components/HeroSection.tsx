@@ -172,8 +172,8 @@ export default function Hero() {
             </span>
           </h1>
           <p className="intro-mask-line mt-4 md:mt-6 max-w-xl text-left md:text-center text-sm md:text-base text-white/55 leading-relaxed translate-y-[110%] will-change-transform">
-            Software engineer building fast React and Next.js products with
-            Node.js and AWS.
+            Full stack software engineer building fast React, Next.js, and
+            React Native products with Node.js and AWS.
           </p>
         </div>
 

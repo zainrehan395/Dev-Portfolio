@@ -117,7 +117,7 @@ export default function ProjectGallery() {
                     Selected work
                 </h2>
                 <p className="mt-4 max-w-2xl text-sm md:text-base text-white/45 leading-relaxed">
-                    Case studies from 12th Spring LLC: CPI Business, Lottae, Time2Wash, and Shahen Express. Content matched to my resume.
+                    Case studies from client work: YaysApp, CPI Business, Lottae, AAA CAR, and Shahen Express.
                 </p>
             </div>
             <div ref={scrollContainerRef} className="relative w-full md:h-screen bg-transparent overflow-hidden" style={{ "--projects-count": PROJECTS.length } as React.CSSProperties}>
