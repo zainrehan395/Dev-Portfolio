@@ -48,7 +48,7 @@ export default function Image() {
               marginBottom: 18,
             }}
           >
-            Software Engineer
+            Full Stack Software Engineer
           </span>
           <span
             style={{
@@ -70,7 +70,7 @@ export default function Image() {
               maxWidth: 920,
             }}
           >
-            React · Next.js · TypeScript · Node.js · AWS
+            React · Next.js · React Native · Node.js · AWS
           </span>
         </div>
 
@@ -84,7 +84,7 @@ export default function Image() {
               textTransform: "uppercase",
             }}
           >
-            2 years shipping production product software
+            3+ years shipping production software
           </span>
         </div>
       </div>

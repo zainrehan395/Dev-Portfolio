@@ -28,6 +28,8 @@ export const metadata: Metadata = {
   keywords: [
     "Zain-ul-Abideen",
     "Software Engineer",
+    "Full Stack Developer",
+    "React Native",
     "React",
     "Next.js",
     "TypeScript",
@@ -62,7 +64,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: SITE_CONFIG.name,
-  jobTitle: "Software Engineer",
+  jobTitle: "Full Stack Software Engineer",
   email: SITE_CONFIG.email,
   telephone: SITE_CONFIG.phone,
   url: SITE_CONFIG.url,

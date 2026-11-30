@@ -3,20 +3,20 @@
 export const SITE_CONFIG = {
   name: "Zain-ul-Abideen",
   shortName: "Zain",
-  title: "Zain-ul-Abideen · Software Engineer",
+  title: "Zain-ul-Abideen · Full Stack Software Engineer",
   description:
-    "Software Engineer with 2 years of experience building scalable React, Next.js, and Node.js applications. Focused on performance, clean architecture, and shipping production-ready product features.",
-  url: "https://zainulabideen.vercel.app",
+    "Full Stack Software Engineer with 3+ years of experience building scalable, production-grade web and mobile applications with React, Next.js, React Native, Node.js, TypeScript, and AWS. Delivered SaaS, messaging, logistics, and marketplace platforms for clients in the United States and the Middle East.",
+  url: "https://dev-portfolio-zain.vercel.app",
   email: "zainrehan395@gmail.com",
   phone: "+92 317 4497273",
   location: "Lahore, Pakistan",
   resumePath: "/Zain-ul-Abideen_Resume.pdf",
   socials: {
-    linkedin: "",
-    github: "",
+    linkedin: "https://www.linkedin.com/in/zain-rehan/",
+    github: "https://github.com/zainrehan395",
   },
   accent: "var(--color-brand)",
-  marqueeText: "SOFTWARE ENGINEER // REACT // NEXT.JS // NODE // AWS // ",
+  marqueeText: "FULL STACK ENGINEER // REACT // NEXT.JS // REACT NATIVE // NODE // AWS // ",
 } as const;
 
 export const EXPERIENCE_DATA = [
@@ -28,25 +28,28 @@ export const EXPERIENCE_DATA = [
     techStack: [
       "React",
       "Next.js",
+      "Nuxt.js",
       "TypeScript",
       "Node.js",
+      "NestJS",
+      "Python",
       "AWS",
-      "Redux",
-      "Zustand",
       "GraphQL",
       "CI/CD",
     ],
     highlights: [
-      "Design and ship React and Next.js apps with careful rendering, routing, and SEO practices.",
-      "Use SSR and SSG in Next.js to improve load performance and search visibility.",
-      "Integrate REST and GraphQL APIs, and implement Node.js and Express endpoints when needed.",
-      "Build AWS workflows with S3 storage, Lambda functions, and CloudFront delivery.",
-      "Own state management with Redux, Zustand, and Context for data-heavy product surfaces.",
-      "Maintain CI/CD pipelines with GitHub Actions and AWS tooling, and mentor through code reviews.",
+      "Design and deliver scalable full-stack applications with React.js, Next.js, Nuxt.js, Node.js, and NestJS, including RESTful and GraphQL APIs for production clients.",
+      "Implement SSR and SSG in Next.js and Nuxt.js to improve page performance, SEO, and user experience.",
+      "Develop backend services in Node.js, NestJS, and Python covering API development, business logic, and database query optimization.",
+      "Architect and deploy AWS cloud solutions (S3, Lambda, CloudFront) for high availability and distributed workloads.",
+      "Maintain CI/CD pipelines with GitHub Actions and AWS pipelines, reducing deployment time and improving release consistency.",
+      "Use Claude Code, Cursor, and Google Stitch for prototyping, code generation, refactoring, testing, and documentation, with manual review to keep quality high.",
+      "Worked with Ultra Mobile, a US telecom client in Costa Mesa, CA, in Agile sprints with global teams, and reduced post-deployment defects by about 20% through code reviews and structured testing.",
+      "Conduct code reviews, enforce clean architecture, and mentor junior developers on code quality and security.",
     ],
     metrics: [
-      { value: "2+", label: "Years shipping" },
-      { value: "SSR", label: "Next.js focus" },
+      { value: "3+", label: "Years shipping" },
+      { value: "Full", label: "Stack delivery" },
       { value: "AWS", label: "Cloud delivery" },
     ],
   },
@@ -57,11 +60,10 @@ export const EXPERIENCE_DATA = [
     period: "Jun 2023 - Jun 2024",
     techStack: ["React", "TypeScript", "REST APIs", "Redux", "Zustand", "Agile"],
     highlights: [
-      "Built and maintained React applications with reusable, performance-minded components.",
-      "Shipped responsive UIs, connected APIs, and collaborated with design and QA end to end.",
-      "Debugged render and load issues to improve perceived performance for users.",
-      "Handled complex client state with Redux, Zustand, and Context API.",
-      "Worked in Agile rituals: sprint planning, stand-ups, and peer review.",
+      "Developed and maintained React.js applications with reusable components, responsive UIs, and REST API integrations.",
+      "Debugged and optimized frontend performance, improving load times and reducing rendering issues.",
+      "Managed complex data flows with Redux, Zustand, and Context API.",
+      "Collaborated with design and QA teams in Agile/Scrum through sprint planning, daily stand-ups, and code reviews.",
     ],
   },
   {
@@ -71,18 +73,63 @@ export const EXPERIENCE_DATA = [
     period: "Mar 2023 - Jun 2023",
     techStack: ["Angular", "TypeScript", "Git", "SDLC"],
     highlights: [
-      "Contributed features and UI improvements to Angular applications.",
-      "Built responsive, reusable TypeScript components for maintainability.",
-      "Debugged and tested with senior engineers to keep the experience smooth.",
-      "Practiced professional SDLC habits with Git-based collaboration.",
+      "Developed features and UI enhancements for Angular web applications.",
+      "Built responsive, reusable components in TypeScript.",
+      "Debugged, tested, and optimized application performance alongside senior developers.",
     ],
   },
 ];
 
-// Case studies for real 12th Spring projects. Copy and highlights are grounded in the resume.
+// Case studies for real client projects. Copy and highlights are grounded in the resume.
 export const PROJECTS = [
   {
     id: "01",
+    title: "YaysApp",
+    tagline: "MESSAGING & CALLING · FREELANCE",
+    role: "Full Stack Engineer (Freelance)",
+    company: "Indexx",
+    period: "Freelance",
+    hook: "Real-time messaging and calling hub: React Native iOS/Android apps and a React/Vite PWA on a shared Node.js API, with Socket.IO chat, WebRTC calls, an AI assistant, and rewards.",
+    problem:
+      "Indexx needed a cross-platform messaging product with real-time chat, voice and video calling, AI features, and rewards, built on top of its existing backend.",
+    desc: "Delivered a cross-platform messaging app (React Native iOS/Android + React/Vite PWA) on a shared Node.js/Express/TypeScript API, extending the existing Indexx backend with chat, calling, AI, and rewards modules. Engineered real-time 1:1 and group chat with Socket.IO and a Redis adapter for multi-node fan-out, optimistic sends with client-ID reconciliation, and S3 presigned media uploads. Built WebRTC voice/video calling with server-authoritative signaling, multi-device ringing, and Twilio TURN/STUN ICE, keeping all media peer-to-peer. Designed an AI assistant with failover across five LLM providers and consent, quota, and cost controls, plus an idempotent rewards ledger with daily caps and referrals.",
+    outcome:
+      "YaysApp shipped on iOS, Android, and the web with real-time chat, peer-to-peer calling, Communities, push notifications, and a CI pipeline with end-to-end WebRTC and accessibility tests.",
+    highlights: [
+      "Delivered a cross-platform messaging app (React Native iOS/Android + React/Vite PWA) on a shared Node.js/Express/TypeScript API, extending the existing Indexx backend with chat, calling, AI, and rewards modules.",
+      "Engineered real-time 1:1 and group chat with Socket.IO and a Redis adapter for multi-node fan-out, optimistic sends with client-ID reconciliation, and S3 presigned media uploads.",
+      "Built WebRTC voice/video calling with server-authoritative signaling, multi-device ringing, and Twilio TURN/STUN ICE, keeping all media peer-to-peer.",
+      "Designed an AI assistant with failover across five LLM providers and consent, quota, and cost controls, plus an idempotent rewards ledger with daily caps and referrals.",
+      "Shipped Communities (roles, moderation, polls, events), FCM and Web Push notifications, and a PWA web client with XSS-safe rendering and route-level code splitting.",
+      "Set up web CI with TypeScript checks, Vitest, Playwright e2e (including real WebRTC video decode and axe accessibility), and bundle-size budgets.",
+    ],
+    tech: [
+      "React Native",
+      "React",
+      "Vite",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Redis",
+      "Socket.IO",
+      "WebRTC",
+      "Twilio",
+      "Firebase",
+      "AWS S3",
+    ],
+    link: "",
+    accent: "var(--color-brand)",
+    diagram: {
+      kind: "fanout" as const,
+      caption: "chat · call · notify",
+      source: { label: "NODE API" },
+      agents: [{ label: "SOCKET.IO" }, { label: "WEBRTC" }, { label: "AI" }],
+      sink: { label: "MONGO + REDIS" },
+      out: { label: "iOS · ANDROID · PWA" },
+    },
+  },
+  {
+    id: "02",
     title: "CPI Business",
     tagline: "MARKETING SITE · 12TH SPRING",
     role: "Software Engineer",
@@ -126,7 +173,7 @@ export const PROJECTS = [
     },
   },
   {
-    id: "02",
+    id: "03",
     title: "Lottae",
     tagline: "MULTI-TENANT PM · 12TH SPRING",
     role: "Software Engineer",
@@ -168,18 +215,18 @@ export const PROJECTS = [
     },
   },
   {
-    id: "03",
-    title: "Time2Wash",
+    id: "04",
+    title: "AAA CAR",
     tagline: "BACKEND PLATFORM · 12TH SPRING",
     role: "Associate Software Engineer → Software Engineer",
     company: "12th Spring LLC",
     period: "Jun 2023 - Present",
-    hook: "Node.js/Express backend for Time2Wash: ~120 APIs, booking workflows, HyperPay and Stripe payments, and JWT-secured mobile checkout for iOS and Android.",
+    hook: "Node.js/Express backend for AAA CAR: ~120 APIs, booking workflows, HyperPay and Stripe payments, and JWT-secured mobile checkout for iOS and Android.",
     problem:
-      "Time2Wash needed a reliable multi-role backend for customers, operators, vendors, and admins — covering bookings, payments, wallets, corporate clients, and native mobile checkout.",
+      "AAA CAR needed a reliable multi-role backend for customers, operators, vendors, and admins — covering bookings, payments, wallets, corporate clients, and native mobile checkout.",
     desc: "Built and extended a Node.js/Express backend with Sequelize and MySQL powering approximately 120 API endpoints for customers, operators, vendors, and admins. Developed booking workflows including slot selection, package purchase and redemption, cancellations, and booking status email notifications. Integrated HyperPay (including Mada) and Stripe checkout and webhooks for packages, wallets, and transaction tracking. Built JWT-secured APIs and native checkout support for iOS and Android customer and operator applications. Implemented corporate client upgrades with OTP verification, discounts, commissions, advertisements, S3 media handling, and dual EJS back-office panels.",
     outcome:
-      "Time2Wash shipped a production backend covering bookings, dual payment rails, mobile JWT APIs, corporate upgrades, and dual EJS admin panels on AWS S3-backed media.",
+      "AAA CAR shipped a production backend covering bookings, dual payment rails, mobile JWT APIs, corporate upgrades, and dual EJS admin panels on AWS S3-backed media.",
     highlights: [
       "Built and extended a Node.js/Express backend with Sequelize and MySQL powering approximately 120 API endpoints for customers, operators, vendors, and admins.",
       "Developed booking workflows including slot selection, package purchase and redemption, cancellations, and booking status email notifications.",
@@ -210,7 +257,7 @@ export const PROJECTS = [
     },
   },
   {
-    id: "04",
+    id: "05",
     title: "Shahen Express",
     tagline: "LOGISTICS MARKETPLACE · MIDDLE EAST",
     role: "Software Engineer",
@@ -253,29 +300,41 @@ export const PROJECTS = [
 export const SKILLS = [
   {
     category: "Languages",
-    items: ["JavaScript", "TypeScript"],
+    items: ["JavaScript (ES6+)", "TypeScript", "Python", "PHP", "SQL", "HTML5", "CSS3"],
   },
   {
     category: "Frontend",
-    items: ["React", "Next.js", "Angular", "Tailwind CSS", "UI libraries"],
+    items: ["React", "Next.js", "React Native", "Nuxt.js", "Angular", "Redux", "Zustand", "Tailwind CSS", "GSAP", "Three.js"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express", "tRPC", "REST", "GraphQL"],
+    items: ["Node.js", "Express", "NestJS", "Laravel", "tRPC", "Socket.IO", "WebRTC", "REST", "GraphQL", "Prisma", "Sequelize"],
   },
   {
-    category: "Cloud & Tooling",
-    items: ["AWS", "Vercel", "Git", "GitHub", "GitHub Actions", "Jira", "Trello"],
+    category: "Databases",
+    items: ["MySQL", "MongoDB", "Redis"],
   },
   {
-    category: "Design",
-    items: ["Figma", "Canva", "Adobe Illustrator"],
+    category: "Cloud & DevOps",
+    items: ["AWS (S3, Lambda, CloudFront, EC2)", "Docker", "GitHub Actions", "CircleCI", "Vercel", "PM2"],
+  },
+  {
+    category: "Integrations",
+    items: ["Stripe", "HyperPay", "Firebase (FCM)", "Twilio", "Web Push", "Google Maps API", "Slack API"],
+  },
+  {
+    category: "Tools & Testing",
+    items: ["Git", "Azure DevOps", "Jira", "pnpm", "Turborepo", "Playwright", "Vitest", "Jest", "Agile/Scrum"],
+  },
+  {
+    category: "AI Tools",
+    items: ["Claude", "Claude Code", "Cursor", "Google Stitch", "Prompt Engineering"],
   },
 ];
 
 export const EDUCATION = [
   {
-    degree: "Bachelor of Computer Sciences",
+    degree: "Bachelor of Computer Science",
     institution: "The University of Lahore",
     period: "2019 - 2023",
     note: "Bachelor's degree",
@@ -298,17 +357,17 @@ export const HERO_PANELS = {
   panel1: {
     tag: "STACK",
     meta: "WHAT I BUILD WITH",
-    title: "SOFTWARE ENGINEER",
-    desc: "TypeScript, React, Next.js, and Node.js apps with a bias for performance, clean code, and ownership.",
+    title: "FULL STACK ENGINEER",
+    desc: "TypeScript, React, Next.js, React Native, and Node.js apps with a bias for performance, clean code, and ownership.",
     stack: [
       "TypeScript",
       "React",
       "Next.js",
+      "React Native",
       "Node.js",
+      "NestJS",
       "AWS",
-      "tRPC",
-      "Tailwind",
-      "Zustand",
+      "WebRTC",
     ],
   },
   panel2: {
@@ -316,12 +375,12 @@ export const HERO_PANELS = {
     meta: "WHERE I ADD VALUE",
     headline: "Full-stack\nproduct work",
     subtext:
-      "Two years shipping CRM and project-management product features with front-end depth and cloud-aware delivery.",
+      "3+ years shipping SaaS, messaging, logistics, and marketplace platforms for clients in the US and the Middle East.",
   },
   panel3: {
     tag: "NOW",
     title: "SHIPPING AT\n12TH SPRING",
-    desc: "Software Engineer building scalable React and Next.js systems with AWS-backed delivery.",
+    desc: "Software Engineer building scalable full-stack systems with Next.js, Node.js, NestJS, and AWS.",
   },
   panel4: {
     tag: "OPEN TO WORK",
